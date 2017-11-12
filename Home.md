@@ -2,8 +2,8 @@
 
   * v0.0.2 - [dist/firephp.xpi](https://github.com/firephp/firephp-for-firefox-devtools/raw/v0.0.2/dist/firephp.xpi)
     * **Known Issues:**
-      * If FirePHP panel in devtools is blank, close and re-open devtools - https://github.com/firephp/firephp-for-firefox-devtools/issues/26
-      * If no logs coming through when they should, click **Manage** and toggle a settings checkbox for headers, click **Close** and reload page - https://github.com/firephp/firephp-for-firefox-devtools/issues/29
+      * If FirePHP panel in devtools is blank, close and re-open devtools ([#26](https://github.com/firephp/firephp-for-firefox-devtools/issues/26))
+      * If no logs coming through when they should, click **Manage** and toggle a settings checkbox for headers, click **Close** and reload page ([29](https://github.com/firephp/firephp-for-firefox-devtools/issues/29))
     * Enable/disable & manage panel for settings and help
   * v0.0.1 - [dist/firephp.xpi](https://github.com/firephp/firephp-for-firefox-devtools/raw/v0.0.1/dist/firephp.xpi)
     * Switch panel context as tabs switch
