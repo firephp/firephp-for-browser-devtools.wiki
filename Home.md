@@ -1,5 +1,16 @@
 # Releases
 
+  * v0.0.4 - [dist/firephp.xpi](https://github.com/firephp/firephp-for-firefox-devtools/raw/v0.0.4/dist/firephp.xpi)
+    * **Known Issues:**
+      * If FirePHP panel in devtools is blank, close and re-open devtools ([#26](https://github.com/firephp/firephp-for-firefox-devtools/issues/26))
+    * Changes:
+      * Auto-scroll console if bottomed on new messages ([#20](https://github.com/firephp/firephp-for-firefox-devtools/issues/20))
+      * Persist logs on navigate option ([#22](https://github.com/firephp/firephp-for-firefox-devtools/issues/22))
+      * Enable logging for sub-requests ([#25](https://github.com/firephp/firephp-for-firefox-devtools/issues/25))
+      * Strange behavior on pages with embedded content ([#32](https://github.com/firephp/firephp-for-firefox-devtools/issues/32))
+      * Skin fixes ([#33](https://github.com/firephp/firephp-for-firefox-devtools/issues/33))
+      * Bring back firebug coloring ([#17](https://github.com/firephp/firephp-for-firefox-devtools/issues/17))
+      * Inspection of nodes/cells
   * v0.0.3 - [dist/firephp.xpi](https://github.com/firephp/firephp-for-firefox-devtools/raw/v0.0.3/dist/firephp.xpi)
     * **Known Issues:**
       * If FirePHP panel in devtools is blank, close and re-open devtools ([#26](https://github.com/firephp/firephp-for-firefox-devtools/issues/26))
