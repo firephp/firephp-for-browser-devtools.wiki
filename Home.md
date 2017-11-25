@@ -1,2 +1,2 @@
-  * [/Releases](Releases)
-  * [/Releases](Releases)
+  * [Releases](/Releases)
+  * [Community Projects](/Community-Projects)
